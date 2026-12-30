@@ -1,2 +1,2 @@
 # Machine-Learning-Course
-Machine learning for physics with Arghya Chattopadhyay.
+Machine learning for physicists with Arghya Chattopadhyay.
